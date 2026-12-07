@@ -1,0 +1,201 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head>   
+    <meta charset="UTF-8">   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <title>Portfolio</title>   
+    <link rel="stylesheet" href="css/style.css">   
+    <script src="js/script.js" defer></script> 
+</head> 
+<body>   
+    <header>
+        <h1>Pydi Swetha</h1>
+        <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        </nav>
+    </header>    
+    <main>
+        <section id="about" class="section">
+            <h2>About Me</h2>    
+        <p>
+            I am a computer science student and currently pursuing my B.Tech 2nd year in RGUKT Nuzvid.
+            Interseted in Artificial Intelligence and Automation.
+            I enjoy learning new technologies and building solutins to real-world problems. 
+             <h3>My Interests</h3>
+                <ul class="interest-list">
+                    <li>Programming</li>
+                    <li>Artificial Intelligence</li>
+                    <li>Problem Solving</li>
+                </ul>
+        </p>
+        <section id="education" class="section">
+            <h2>Education</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.Tech CSE</td>
+                            <td>RGUKT Nuzvid</td>
+                            <td>2025-2029</td>
+                        </tr>
+                        <tr>
+                            <td>Intermediate</td>
+                            <td>RGUKT Nuzvid</td>
+                            <td>2023-2024</td>
+                        </tr>
+                        <tr>
+                            <td>SSC</td>
+                            <td>KGBV School</td>
+                            <td>2018- 2023</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+             <section id="skills" class="section container">
+            <h2 class="section-title">My Skills</h2>
+
+            <p class="section-description">
+                Technologies and programming languages
+                I have been learning.
+            </p>
+
+            <div id="skillsContainer" class="skills-grid">
+                <!-- Skills generated using JavaScript -->
+            </div>
+        </section>
+         <section id="projects" class="section container">
+            <h2 class="section-title">My Projects</h2>
+
+            <p class="section-description">
+                Some projects from my learning journey.
+            </p>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="All">
+                    java
+                </button>
+
+                <button class="filter-btn" data-filter="Web">
+                    Web
+                </button>
+
+                <button class="filter-btn" data-filter="Python">
+                    Python
+                </button>
+            </div>
+            <div id="projectsContainer" class="projects-grid">
+                <!-- Projects generated using JavaScript -->
+            </div>
+        </section>
+         <section id="contact" class="section container">
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact-layout">
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+
+                        <input type="email"
+                          id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="msg">Your Message</label>
+
+                        <textarea id="msg"
+                                  name="msg"
+                                  rows="5"
+                                  placeholder="Write your message"
+                                  required></textarea>
+                    </div> <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                    <p id="formMsg" aria-live="polite"></p>
+
+                </form>
+
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        Feel free to connect with me
+                        through these platforms.
+                    </p>
+
+                    <a href="mailto:yourmail@example.com">
+                        Email Me
+                    </a>
+
+                    <a href="https://github.com/yourusername"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/yourusername"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn
+                    </a>
+
+                    <iframe
+                        src="https://www.google.com/maps?q=RGUKT+Nuzvid&output=embed"
+                        title="RGUKT Nuzvid location"
+                        width="100%"
+                        height="220"
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            &copy; <span id="year"></span>
+            Your Name. All Rights Reserved.
+        </p>
+
+        <a href="#top">Back to Top</a>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" aria-label="Back to top">
+        ↑
+    </button>
+
+</body>
+</html>
+                             
+    
