@@ -1,170 +1,371 @@
-<!DOCTYPE html> 
-<html lang="en"> 
-<head>   
-    <meta charset="UTF-8">   
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
-    <title>Portfolio</title>   
-    <link rel="stylesheet" href="css/style.css">   
-    <script src="js/script.js" defer></script> 
-</head> 
-<body>   
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio of Pydi Swetha, a Computer Science student interested in AI and Automation.">
+
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body id="top">
+
+
     <header>
-        <h1>Pydi Swetha</h1>
-        <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+
+        <h1 class="logo">Swetha<span>.</span></h1>
+
+        <nav aria-label="Main navigation">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
         </nav>
-    </header>    
+
+    </header>
+
+
     <main>
+
+
+        <section id="home" class="hero container">
+
+            <div class="hero-content">
+
+                <p id="greeting" class="greeting">
+                    Welcome!
+                </p>
+
+                <h2>
+                    Hello, I'm <span>Swetha</span>
+                </h2>
+
+                <h3>Computer Science Student</h3>
+
+                <p>
+                    I am a B.Tech Computer Science student
+                    interested in Artificial Intelligence,
+                    Python and Automation.
+                    I enjoy learning new technologies and
+                    building practical projects.
+                </p>
+
+                <a href="#projects" class="btn">
+                    Explore My Projects
+                </a>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img
+                    src="images/profile.jpg"
+                    alt="Profile photograph of Pydi Swetha"
+                    width="270"
+                    height="270"
+                >
+
+            </div>
+
+        </section>
+
         <section id="about" class="section">
-            <h2>About Me</h2>    
-        <p>
-            I am a computer science student and currently pursuing my B.Tech 2nd year in RGUKT Nuzvid.
-            Interseted in Artificial Intelligence and Automation.
-            I enjoy learning new technologies and building solutins to real-world problems. 
-             <h3>My Interests</h3>
-                <ul class="interest-list">
-                    <li>Programming</li>
-                    <li>Artificial Intelligence</li>
-                    <li>Problem Solving</li>
-                </ul>
-        </p>
+
+            <h2 class="section-title">About Me</h2>
+
+            <p>
+                I am a Computer Science student currently
+                pursuing my second year of B.Tech at
+                Rajiv Gandhi University of Knowledge
+                Technologies (RGUKT), Nuzvid.
+
+                I am interested in Artificial Intelligence
+                and Automation. I enjoy learning new
+                technologies and building solutions to
+                real-world problems.
+            </p>
+
+
+            <h3>My Interests</h3>
+
+            <ul class="interest-list">
+
+                <li>Programming</li>
+                <li>Artificial Intelligence</li>
+                <li>Automation</li>
+                <li>Problem Solving</li>
+
+            </ul>
+        </section>
+
         <section id="education" class="section">
-            <h2>Education</h2>
+
+            <h2 class="section-title">Education</h2>
+
             <div class="table-container">
+
                 <table>
+
+                    <caption>
+                        My Educational Qualifications
+                    </caption>
+
                     <thead>
+
                         <tr>
                             <th>Degree</th>
                             <th>Institution</th>
                             <th>Year</th>
                         </tr>
+
                     </thead>
+
                     <tbody>
+
                         <tr>
                             <td>B.Tech CSE</td>
                             <td>RGUKT Nuzvid</td>
                             <td>2025-2029</td>
                         </tr>
+
                         <tr>
                             <td>Intermediate</td>
                             <td>RGUKT Nuzvid</td>
                             <td>2023-2024</td>
                         </tr>
+
                         <tr>
                             <td>SSC</td>
                             <td>KGBV School</td>
-                            <td>2018- 2023</td>
+                            <td>2018-2023</td>
                         </tr>
+
                     </tbody>
+
                 </table>
+
             </div>
+
         </section>
-             <section id="skills" class="section container">
+
+        <section id="skills" class="section container">
+
             <h2 class="section-title">My Skills</h2>
 
             <p class="section-description">
+
                 Technologies and programming languages
                 I have been learning.
+
             </p>
 
             <div id="skillsContainer" class="skills-grid">
+
                 <!-- Skills generated using JavaScript -->
+
             </div>
+
         </section>
-         <section id="projects" class="section container">
+
+
+        <section id="projects" class="section container">
+
             <h2 class="section-title">My Projects</h2>
 
             <p class="section-description">
+
                 Some projects from my learning journey.
+
             </p>
 
+
+
             <div class="filter-buttons">
-                <button class="filter-btn active" data-filter="All">
-                    java
+
+                <button
+                    class="filter-btn active"
+                    data-filter="All"
+                    type="button">
+
+                    All
+
                 </button>
 
-                <button class="filter-btn" data-filter="Web">
+
+                <button
+                    class="filter-btn"
+                    data-filter="Java"
+                    type="button">
+
+                    Java
+
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    data-filter="Web"
+                    type="button">
+
                     Web
+
                 </button>
 
-                <button class="filter-btn" data-filter="Python">
+
+                <button
+                    class="filter-btn"
+                    data-filter="Python"
+                    type="button">
+
                     Python
+
                 </button>
+
             </div>
+
+
+
             <div id="projectsContainer" class="projects-grid">
-                <!-- Projects generated using JavaScript -->
+
+
             </div>
+
         </section>
-         <section id="contact" class="section container">
+
+
+
+        <section id="contact" class="section container">
+
             <h2 class="section-title">Contact Me</h2>
 
+            <p class="section-description">
+
+                Have a question or want to connect?
+                Feel free to send me a message.
+
+            </p>
+
+
             <div class="contact-layout">
+
+
 
                 <form id="contactForm">
 
                     <div class="form-group">
-                        <label for="name">Your Name</label>
 
-                        <input type="text"
-                               id="name"
-                               name="name"
-                               placeholder="Enter your name"
-                               required>
+                        <label for="name">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
                     </div>
 
-                    <div class="form-group">
-                        <label for="email">Your Email</label>
 
-                        <input type="email"
-                          id="email"
-                               name="email"
-                               placeholder="Enter your email"
-                               required>
+                    <div class="form-group">
+
+                        <label for="email">
+                            Your Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
                     </div>
 
-                    <div class="form-group">
-                        <label for="msg">Your Message</label>
 
-                        <textarea id="msg"
-                                  name="msg"
-                                  rows="5"
-                                  placeholder="Write your message"
-                                  required></textarea>
-                    </div> <button type="submit" class="btn">
+                    <div class="form-group">
+
+                        <label for="msg">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="msg"
+                            name="msg"
+                            rows="5"
+                            placeholder="Write your message"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn">
+
                         Send Message
+
                     </button>
+
 
                     <p id="formMsg" aria-live="polite"></p>
 
                 </form>
 
+
+
                 <div class="contact-info">
+
                     <h3>Let's Connect</h3>
 
                     <p>
+
                         Feel free to connect with me
                         through these platforms.
+
                     </p>
 
+
                     <a href="mailto:yourmail@example.com">
+
                         Email Me
+
                     </a>
 
-                    <a href="https://github.com/yourusername"
-                       target="_blank"
-                       rel="noopener noreferrer">
+
+                    <a
+                        href="https://github.com/yourusername"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
                         GitHub
+
                     </a>
 
-                    <a href="https://www.linkedin.com/in/yourusername"
-                       target="_blank"
-                       rel="noopener noreferrer">
+
+                    <a
+                        href="https://www.linkedin.com/in/yourusername"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
                         LinkedIn
+
                     </a>
+
+
 
                     <iframe
                         src="https://www.google.com/maps?q=RGUKT+Nuzvid&output=embed"
@@ -173,29 +374,47 @@
                         height="220"
                         loading="lazy">
                     </iframe>
+
                 </div>
 
             </div>
+
         </section>
 
     </main>
 
-    <!-- FOOTER -->
+
+
     <footer class="footer">
+
         <p>
+
             &copy; <span id="year"></span>
-            Your Name. All Rights Reserved.
+            Pydi Swetha. All Rights Reserved.
+
         </p>
 
-        <a href="#top">Back to Top</a>
+
+        <a href="#top">
+
+            Back to Top
+
+        </a>
+
     </footer>
 
-    <!-- BACK TO TOP BUTTON -->
-    <button id="backToTop" aria-label="Back to top">
+
+
+    <button
+        id="backToTop"
+        type="button"
+        aria-label="Back to top">
+
         ↑
+
     </button>
 
+
 </body>
+
 </html>
-                             
-    
