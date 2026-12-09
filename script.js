@@ -48,21 +48,20 @@ const projects = [
         category: "Web",
         description: "A responsive personal portfolio built using HTML, CSS and JavaScript.",
         image: "images/project1.jpg",
-        link: "https://github.com/yourusername/portfolio"
+        link: "https://swetha-pydi-12-1.github.io/MyPortfolio/"
     },
     {
         title: "Java Mini Project",
         category: "Java",
         description: "A Java-based mini project demonstrating object-oriented programming.",
-        image: "images/project2.jpg",
-        link: "https://github.com/yourusername/java-project"
+        link: "https://swetha-pydi-12-1.github.io/Java-Mini-Project/"
     },
     {
-        title: "Python Project",
-        category: "Python",
-        description: "A beginner-friendly Python project demonstrating programming concepts.",
+        title: "GEM Procurement",
+        category: "AI,Frontend and Backend",
+        description: "AI powered Integrated Bid Compliance Platform for Gem Procurement ",
         image: "images/project3.jpg",
-        link: "https://github.com/yourusername/python-project"
+        link: "https://pramaan-snowy.vercel.app/"
     }
 ];
 
@@ -172,5 +171,4 @@ if (backToTop) {
         });
     });
 }
-
-alert("Welcome to my portfolio!");
+alert("welcome to my portfolio")
