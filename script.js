@@ -171,4 +171,3 @@ if (backToTop) {
         });
     });
 }
-alert("welcome to my portfolio")
