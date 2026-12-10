@@ -27,7 +27,7 @@ Features
 
 Screenshot
 
-"Portfolio Website Screenshot" (images/portfolio-home.png)
+"Portfolio Website Screenshot" images/portfolio-home.png
 
 Live Link
 
