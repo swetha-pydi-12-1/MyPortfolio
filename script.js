@@ -53,8 +53,9 @@ const projects = [
     {
         title: "Java Mini Project",
         category: "Java",
-        description: "A Java-based mini project demonstrating object-oriented programming.",
-        link: "https://swetha-pydi-12-1.github.io/Java-Mini-Project/"
+        image: "images/project2.png",
+        description: "Java Swing-based Labour Management System for worker registration,occupation-based search, availability tracking, and file-based data storage.",
+        link: "https://github.com/swetha-pydi-12-1/Java-Mini-Project"
     },
     {
         title: "GEM Procurement",
