@@ -25,7 +25,7 @@ const skills = [
     "Python",
     "HTML",
     "CSS",
-    "JavaScript",
+    "Problem Solving",
     "SQL"
 ];
 
